@@ -80,7 +80,7 @@
     "@types/node": "^25.6.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.1",
+    "@vitejs/plugin-react": "^6.0.2",
     "react": "19.2.5",
     "react-dom": "19.2.5",
     "react-native": "^0.85.2",
@@ -88,8 +88,8 @@
     "rozenite": "^1.8.1",
     "tailwindcss": "4.3.0",
     "typescript": "~6.0.3",
-    "vite": "^8.0.12",
-    "vitest": "^4.1.5",
+    "vite": "^8.0.13",
+    "vitest": "^4.1.6",
     "zustand": "^5.0.12"
   }
 }
